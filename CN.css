@@ -1,0 +1,88 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+body{background-image: url("background.jpg"); 
+    font-size: 17px;}
+
+h1{ text-align: center;
+    margin-bottom: 1em;
+color:#4E8BC4;
+font-family: 'MyFont';}
+h3 {background-color: #fad9e3;
+color:#021f2e;}
+h4 {color:#e81a54;
+font-style: italic;}
+h3, h4{margin-top: 1em;}
+
+p{  text-align: justify; 
+    margin-bottom: 1em}
+b {text-decoration: underline;}
+
+/* Khối nội dung màu trắng */
+.container{ width: 70%;
+            margin: 50px auto;  /* căn giữa */
+            background-color: white;
+            padding: 40px;
+            border-radius: 15px;
+            transition: 1s;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.09);}
+
+
+
+.row{display: flex;
+    justify-content: space-between;
+    margin-top: 30px;}
+
+.left{width: 50%;}
+
+.right{ width: 50%; 
+        text-align: right;}
+
+.center{text-align: center;}
+
+.section{margin-top: 40px;}
+
+
+@font-face {
+    font-family: 'MyFont';
+    src: url('myfont.ttf') format('truetype');
+}
+.fact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #EBF7FF;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+/* Bên trái */
+.fact-text {
+    width: 60%;
+}
+
+.fact-text h3 {
+    margin-bottom: 15px;
+    color: #197DC2;
+    background-color: transparent;
+    font-family: 'MyFont';
+}
+
+/* Bên phải */
+.fact-img {
+    width: 40%;
+    text-align: right;
+}
+
+.fact-img img {
+    width: 220px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.fact-img img:hover {
+    transform: scale(1.05);
+}
